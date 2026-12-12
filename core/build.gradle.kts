@@ -33,7 +33,7 @@ dependencies {
   implementation("org.json:json:20260814")
   implementation("commons-io:commons-io:2.22.0")
 
-  implementation("io.netty:netty-all:4.2.20.Final")
+  implementation("io.netty:netty-all:4.2.21.Final")
 
   implementation("de.lukasbreuer:signar:1.0.0")
 }
